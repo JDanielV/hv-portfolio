@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import "../styles/main.css";
+import "../styles/main.scss";
 import Work from "./Work";
 import About from "./About";
 import PhotoViewer from './PhotoViewer';

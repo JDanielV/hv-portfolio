@@ -1,5 +1,5 @@
 import Landing from './components/Landing';
-import "./styles/main.css"
+import "./styles/main.scss"
 
 function App() {
   return (
