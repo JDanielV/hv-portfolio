@@ -32,10 +32,12 @@
 - Consumes: nothing
 - Produces: nothing (no other task depends on this file existing)
 
-- [ ] **Step 1: Confirm nothing in `src` references the resume asset**
+- [ ] **Step 1: Confirm nothing in `src` references the resume asset by path/import**
 
-Run: `grep -ri "resume" -r src`
-Expected: no matches (the download button was already removed in a prior commit — this is just the leftover file).
+Run: `grep -rn "resume.pdf\|assets/files" src`
+Expected: no matches (the download button and its import were already removed in a prior commit — this is just the leftover file).
+
+Note: `grep -ri "resume" src` will still find one unrelated match at this point — the word "resume" inside the old hero paragraph in `src/components/Landing.tsx` ("...my contact details and resume."). That whole paragraph is out of scope here; it's deleted wholesale in Task 6 when the hero copy is replaced. Task 8's final verification re-checks that the word is gone everywhere once Task 6 has run.
 
 - [ ] **Step 2: Delete the file**
 
