@@ -687,7 +687,7 @@ import React, { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import Nav from './components/Nav';
 import Landing from './components/Landing';
-import "./styles/main.css"
+import "./styles/main.scss"
 
 function App() {
     const { t, i18n } = useTranslation();
@@ -1039,7 +1039,7 @@ Replace the full contents of `src/components/Landing.tsx`:
 ```tsx
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import "../styles/main.css";
+import "../styles/main.scss";
 import Work from "./Work";
 import Contact from "./Contact";
 import PhotoViewer from './PhotoViewer';
