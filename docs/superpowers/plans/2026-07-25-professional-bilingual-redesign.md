@@ -419,6 +419,8 @@ $font-family-base: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
 
 Delete `src/assets/fonts/PatrickHandSC-Regular.ttf`. If `src/assets/fonts/` is now empty, delete the empty directory too.
 
+Known transitional state: `src/styles/partials/_landing.scss` (not touched by this task) still has `font-family: "Patrick Hand SC", sans-serif;` in two places. Since the font file is now deleted, that rule falls back to the browser's default sans-serif — not Montserrat — until Task 6 fully rewrites `_landing.scss` to use `$font-family-base`. This is expected and intentional (Task 6 is explicitly scoped to that rewrite); do not fix `_landing.scss` in this task.
+
 - [ ] **Step 8: Update `main.scss`'s app layout for a stacked nav + content structure**
 
 In `src/styles/main.scss`, change the `.app` rule (currently lines 16-19):
@@ -1562,7 +1564,7 @@ Expected: build succeeds with no errors and no new warnings introduced by this w
 Run each of the following and confirm no matches:
 ```bash
 grep -ri "resume" src
-grep -ri "PatrickHandSC" src
+grep -rEi "Patrick.?Hand.?SC" src
 grep -ri "about-me" src
 grep -rn "logo.svg" src
 grep -rn "hectorvillaverde@shaw.ca" src
