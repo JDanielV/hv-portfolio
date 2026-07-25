@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import "../styles/main.scss";
 import Work from "./Work";
-import About from "./About";
+import Contact from "./Contact";
 import PhotoViewer from './PhotoViewer';
-import LinkedInLogo from "../assets/linkedin_blue.svg";
 import { GalleryImage } from './images';
 
 export interface SectionProps {
@@ -11,7 +11,7 @@ export interface SectionProps {
 }
 
 const Landing = () => {
-
+    const { t } = useTranslation();
     const [clickedImg, setClickedImg] = useState<GalleryImage | null>(null);
 
     const handleImgClick = (img: GalleryImage) => {
@@ -22,34 +22,34 @@ const Landing = () => {
         setClickedImg(null);
     }
 
+    const servicesNeeds = t('servicesNeeds', { returnObjects: true }) as string[];
+
     return (
         <section className='landing'>
             <main className='landing__main'>
-                <div className="landing__main-texts-wrapper">
-                    <div className='landing__main-wrapper-text'>
-                        <p className='landing__main-header-text'>Welcome to my portfolio.</p>
-                        <p className='landing__main-text'>I'm Hector. Here you can find photos of some of the products that I've sold, my contact details and resume.</p>
-                        <p className='landing__main-header-text'>Thank you for stopping by!</p>
-                    </div>
-                    <div className='landing__main-wrapper-text'>
-                        <div className="landing__main-contact">
-                            <span className='landing__main-text-contact'>hectorvillaverde@shaw.ca</span>
-                            <span className='landing__main-text-contact'>Vancouver BC, Canada</span>
-                            <div className="landing__main-contact-links">
-                                <a href="https://www.linkedin.com/in/hector-villaverde-9a24019/" target='_blank'>
-                                    <img src={LinkedInLogo} alt="link to linkedin profile" className="landing__main-contact-link" />
-                                </a>
-                            </div>
-                        </div>
-                    </div>
+                <h1 className='landing__main-heading'>{t('heroHeading')}</h1>
+                <div className='landing__main-bio'>
+                    <p>{t('bioParagraph1')}</p>
+                    <p>{t('servicesIntro')}</p>
+                    <ul className='landing__main-services-list'>
+                        {servicesNeeds.map((need, i) => (
+                            <li key={i}>{need}</li>
+                        ))}
+                    </ul>
+                    <p>{t('availability')}</p>
+                    <p>{t('approach')}</p>
+                    <p>
+                        {t('ctaPrefix')}
+                        <a className='landing__main-cta-link' href="#contact">{t('ctaLinkText')}</a>
+                    </p>
                 </div>
                 <Work handleImgClick={handleImgClick} />
-                <About handleImgClick={handleImgClick} />
+                <Contact />
             </main>
-            {clickedImg && 
-                <PhotoViewer 
-                    img={clickedImg} 
-                    handleClosePhotoViewer={handleClosePhotoViewer} 
+            {clickedImg &&
+                <PhotoViewer
+                    img={clickedImg}
+                    handleClosePhotoViewer={handleClosePhotoViewer}
                 />
             }
         </section>
