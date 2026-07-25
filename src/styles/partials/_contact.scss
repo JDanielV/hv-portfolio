@@ -1,0 +1,35 @@
+@import './colors';
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .75rem;
+    text-align: center;
+
+    &__email {
+        color: $color-accent;
+        text-decoration: none;
+        font-size: 1.125rem;
+        font-weight: 500;
+
+        &:hover,
+        &:focus-visible {
+            text-decoration: underline;
+        }
+    }
+
+    &__location {
+        color: $color-text-secondary;
+    }
+
+    &__linkedin {
+        margin-top: .5rem;
+        display: inline-flex;
+    }
+
+    &__linkedin-icon {
+        height: 1.75rem;
+        width: 1.75rem;
+    }
+}
