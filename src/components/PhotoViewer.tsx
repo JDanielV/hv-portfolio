@@ -1,4 +1,5 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { GalleryImage } from './images';
 import CloseSvg from "../assets/close.svg";
 
@@ -8,6 +9,7 @@ interface PhotoViewerProps {
 }
 
 const PhotoViewer = ({ img, handleClosePhotoViewer }: PhotoViewerProps) => {
+    const { t } = useTranslation();
 
     return (
         <div className='photo-viewer'>
@@ -17,7 +19,7 @@ const PhotoViewer = ({ img, handleClosePhotoViewer }: PhotoViewerProps) => {
                     <span className="photo-viewer__text">{img.description}</span>
                 </div>
                 <button className="photo-viewer__close-btn" onClick={handleClosePhotoViewer}>
-                    <img src={CloseSvg} alt="close" className="photo-viewer__close-img" />
+                    <img src={CloseSvg} alt={t('closeButtonAlt')} className="photo-viewer__close-img" />
                 </button>
             </div>
             <div className="photo-viewer__overlay"></div>
