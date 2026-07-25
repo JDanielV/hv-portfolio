@@ -9,3 +9,10 @@ test('renders the nav and hero heading', () => {
     expect(screen.getByRole('link', { name: 'Work' })).toBeInTheDocument();
     expect(screen.getByText('Welcome to my portfolio.')).toBeInTheDocument();
 });
+
+test('sets document lang and title based on the current language', () => {
+    renderWithI18n(<App />, 'es');
+
+    expect(document.documentElement.lang).toBe('es');
+    expect(document.title).toBe('Hector Villaverde - Ventas y Desarrollo de Negocios');
+});

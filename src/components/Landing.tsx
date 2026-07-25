@@ -22,7 +22,8 @@ const Landing = () => {
         setClickedImg(null);
     }
 
-    const servicesNeeds = t('servicesNeeds', { returnObjects: true }) as string[];
+    const servicesNeedsRaw = t('servicesNeeds', { returnObjects: true });
+    const servicesNeeds = Array.isArray(servicesNeedsRaw) ? servicesNeedsRaw as string[] : [];
 
     return (
         <section className='landing'>
