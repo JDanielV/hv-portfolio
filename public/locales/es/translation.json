@@ -1,0 +1,26 @@
+{
+    "navWork": "Trabajo",
+    "navContact": "Contacto",
+    "documentTitle": "Hector Villaverde - Ventas y Desarrollo de Negocios",
+    "logoAlt": "Hector Villaverde - Ventas, Desarrollo de Negocios",
+    "heroHeading": "Bienvenido a mi portafolio.",
+    "bioParagraph1": "Con más de 20 años desempeñándome como representante de fabricantes, consultor en ventas y bróker, trabajo con fabricantes de Canadá y México. Mi experiencia va desde autoservicios, foodservice, mayoreo, y sector manufacturero, en donde exitosamente he representado líneas de productos, manejado cuentas clave y facilitado desarrollo de nuevos negocios internacionales.",
+    "servicesIntro": "Trabajo con fabricantes que están buscando:",
+    "servicesNeeds": [
+        "Representación de ventas en un nuevo territorio",
+        "Nuevos clientes y manejo de cuenta",
+        "Estrategias de entrada al mercado de Canadá y México",
+        "Desarrollo de canales de distribución",
+        "Proveeduría de productos",
+        "Consultoría comercial"
+    ],
+    "availability": "Trabajo con un número limitado de proyectos de desarrollo de negocios.",
+    "approach": "Mi enfoque es simple: entender el mercado, construir relaciones, crear oportunidades y entregar resultados.",
+    "ctaPrefix": "Si a tu empresa le vendría bien apoyo con el desarrollo de ventas o la expansión de mercado, me encantaría ",
+    "ctaLinkText": "platicar.",
+    "workTitle": "Mi trabajo",
+    "workIntro": "Este álbum es un recuento de algunos de los productos e industrias en los que tengo experiencia. Haz clic en una foto para agrandarla y expandir la galería.",
+    "contactTitle": "Contacto",
+    "linkedinAlt": "Perfil de LinkedIn de Hector Villaverde",
+    "closeButtonAlt": "Cerrar"
+}
