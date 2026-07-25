@@ -5,6 +5,7 @@ import Work from "./Work";
 import Contact from "./Contact";
 import PhotoViewer from './PhotoViewer';
 import { GalleryImage } from './images';
+import Logo from '../assets/images/logo.jpg';
 
 export interface SectionProps {
     handleImgClick: (img: GalleryImage) => void;
@@ -28,6 +29,7 @@ const Landing = () => {
     return (
         <section className='landing'>
             <main className='landing__main'>
+                <img className='landing__main-logo' src={Logo} alt={t('logoAlt')} />
                 <h1 className='landing__main-heading'>{t('heroHeading')}</h1>
                 <div className='landing__main-bio'>
                     <p>{t('bioParagraph1')}</p>

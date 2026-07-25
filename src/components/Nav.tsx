@@ -1,6 +1,5 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import Logo from '../assets/images/logo.jpg';
 
 const Nav = () => {
     const { t, i18n } = useTranslation();
@@ -11,9 +10,6 @@ const Nav = () => {
 
     return (
         <nav className="nav">
-            <a href="#top" className="nav__logo-link">
-                <img className="nav__logo" src={Logo} alt={t('logoAlt')} />
-            </a>
             <div className="nav__links">
                 <a href="#work" className="nav__link">{t('navWork')}</a>
                 <a href="#contact" className="nav__link">{t('navContact')}</a>

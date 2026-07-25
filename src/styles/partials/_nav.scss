@@ -28,21 +28,6 @@
         padding: .75rem 1rem;
     }
 
-    &__logo-link {
-        display: flex;
-        align-items: center;
-        line-height: 0;
-    }
-
-    &__logo {
-        height: 2.75rem;
-        width: auto;
-
-        @include mobile {
-            height: 2.25rem;
-        }
-    }
-
     &__links {
         display: flex;
         gap: 1.5rem;
