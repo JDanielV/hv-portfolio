@@ -3,7 +3,6 @@ import "../styles/main.scss";
 import Work from "./Work";
 import About from "./About";
 import PhotoViewer from './PhotoViewer';
-import HeaderLogo from "../assets/logo.svg";
 import LinkedInLogo from "../assets/linkedin_blue.svg";
 import { GalleryImage } from './images';
 
@@ -25,10 +24,6 @@ const Landing = () => {
 
     return (
         <section className='landing'>
-            <header className='landing__header'>
-                <img className="landing__header-logo" src={HeaderLogo} alt="logo with capital letters HV" />
-            </header>
-
             <main className='landing__main'>
                 <div className="landing__main-texts-wrapper">
                     <div className='landing__main-wrapper-text'>
