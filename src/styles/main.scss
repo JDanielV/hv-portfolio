@@ -1,19 +1,29 @@
+@import './partials/colors';
+@import './partials/fonts';
+@import './partials/nav';
 @import './partials/landing';
 @import './partials/section';
-@import './partials/utils';
 @import './partials/photo-viewer';
+@import './partials/contact';
 
 * {
     box-sizing: border-box;
-    max-width: 100vw;
+    max-width: 100%;
     margin: 0;
   }
-  
+
 html {
     scroll-behavior: smooth;
 }
 
+body {
+    background-color: $color-bg;
+    color: $color-text;
+    font-family: $font-family-base;
+}
+
 .app {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
 }

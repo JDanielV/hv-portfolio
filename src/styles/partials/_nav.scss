@@ -1,0 +1,74 @@
+@import './breakpoints';
+@import './colors';
+@import './fonts';
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .75rem 2rem;
+    background-color: $color-bg;
+    border-bottom: 1px solid $color-border;
+    font-family: $font-family-base;
+
+    @include tablet {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: .75rem 1rem;
+    }
+
+    @include mobile {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: .75rem 1rem;
+    }
+
+    &__links {
+        display: flex;
+        gap: 1.5rem;
+    }
+
+    &__link {
+        color: $color-text;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1rem;
+
+        &:hover,
+        &:focus-visible {
+            color: $color-accent;
+        }
+    }
+
+    &__lang-toggle {
+        display: flex;
+        gap: .4rem;
+    }
+
+    &__lang-btn {
+        border: none;
+        background: none;
+        font-family: inherit;
+        font-size: .875rem;
+        font-weight: 600;
+        color: $color-text-secondary;
+        cursor: pointer;
+        padding: .2rem .3rem;
+
+        &:hover,
+        &:focus-visible {
+            color: $color-accent;
+        }
+
+        &_active {
+            color: $color-accent;
+            text-decoration: underline;
+            text-underline-offset: .2rem;
+        }
+    }
+}

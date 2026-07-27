@@ -45,11 +45,6 @@ import workImg44 from "../assets/images/work/Understanding-customer-needs.jpg";
 import workImg45 from "../assets/images/work/logistics-truck.jpg";
 import workImg46 from "../assets/images/work/flexible-packaging.jpg";
 
-import aboutImg1 from "../assets/images/about-me/Personal-interests-1.jpg"
-import aboutImg2 from "../assets/images/about-me/Personal-interests-2.jpg"
-import aboutImg3 from "../assets/images/about-me/Personal-interests-3.jpg"
-import aboutImg4 from "../assets/images/about-me/Personal-interests-4.jpg"
-
 export interface GalleryImage {
     img: string,
     description: string
@@ -241,22 +236,3 @@ export const workImgs: GalleryImage[] = [
         description: "Understanding customer needs"
     },
 ];
-
-export const aboutImgs: GalleryImage[] = [
-    {
-        img: aboutImg1,
-        description: "I collect basketballs - and I will take any opportunity to use them."
-    },
-    {
-        img: aboutImg2,
-        description: "I love riding my BMX bike."
-    },
-    {
-        img: aboutImg3,
-        description: "Don’t be surprised if you run into me at a baseball game!"
-    },
-    {
-        img: aboutImg4,
-        description: "Calvin and Hobbes is one of my favourite comics - a bedtime classic."
-    }
-]
